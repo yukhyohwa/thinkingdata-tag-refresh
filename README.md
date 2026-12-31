@@ -13,7 +13,7 @@ Designed to be run as a **Windows Scheduled Task**.
 ### 1. First-time Setup
 
 Double-click `setup.bat` — it will:
-- Create a Python virtual environment (`venv/`)
+- Create a virtual environment (`venv/`) with Microsoft Store Python 3.13
 - Install `playwright` and `python-dotenv`
 - Download the Chromium browser
 
